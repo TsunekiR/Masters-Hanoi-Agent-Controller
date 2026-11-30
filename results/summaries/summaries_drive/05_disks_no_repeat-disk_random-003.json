@@ -1,0 +1,64 @@
+{
+  "condition": "symbolic_validator",
+  "distance_increase_rejections": 0,
+  "distance_increasing_moves": 8,
+  "distance_reducing_moves": 32,
+  "domain": "hanoi",
+  "empty_responses": 0,
+  "enforce_goal_distance": false,
+  "enforce_no_repeat_disk": true,
+  "enforce_no_undo": false,
+  "equal_distance_moves": 11,
+  "executed_actions": 51,
+  "experiment_id": "phase1",
+  "ff_plan_mismatches": 0,
+  "ff_reference_plan_length": 31,
+  "ff_reference_state_count": 31,
+  "final_distance_to_goal": 7,
+  "furthest_ff_reference_state_reached": 22,
+  "goal_distance_feedback": false,
+  "immediate_undo_rejections": 0,
+  "initial_distance_to_goal": 31,
+  "input_tokens": null,
+  "invalid_actions": 73,
+  "invalid_domain_actions": 0,
+  "model": "random",
+  "model_config": {
+    "base_seed": 42,
+    "enforce_goal_distance": false,
+    "enforce_no_repeat_disk": true,
+    "goal_distance_feedback": false,
+    "selection_policy": "uniform_legal_moves"
+  },
+  "normalized_ff_reference_state_progress": 0.7096774193548387,
+  "num_disks": 5,
+  "output_tokens": null,
+  "problem": "hanoi-5",
+  "random_seed": 44,
+  "repeated_disk_rejections": 73,
+  "run_id": "05_disks_no_repeat-disk_random-003",
+  "success": false,
+  "success_at_turn_budgets": {
+    "1x": {
+      "success": false,
+      "turn_budget": 31
+    },
+    "2x": {
+      "success": false,
+      "turn_budget": 62
+    },
+    "4x": {
+      "success": false,
+      "turn_budget": 124
+    },
+    "8x": {
+      "success": null,
+      "turn_budget": 248
+    }
+  },
+  "syntax_errors": 0,
+  "termination_reason": "MAX_TURNS_REACHED",
+  "total_tokens": null,
+  "total_turns": 124,
+  "trajectory_reference_plan_efficiency_ratio": 1.6451612903225807
+}

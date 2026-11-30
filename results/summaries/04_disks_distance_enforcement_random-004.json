@@ -1,0 +1,63 @@
+{
+  "condition": "symbolic_validator",
+  "distance_increase_rejections": 38,
+  "distance_increasing_moves": 0,
+  "distance_reducing_moves": 14,
+  "domain": "hanoi",
+  "empty_responses": 0,
+  "enforce_goal_distance": true,
+  "enforce_no_repeat_disk": false,
+  "enforce_no_undo": false,
+  "equal_distance_moves": 8,
+  "executed_actions": 22,
+  "experiment_id": "phase1",
+  "ff_plan_mismatches": 0,
+  "ff_reference_plan_length": 15,
+  "ff_reference_state_count": 15,
+  "final_distance_to_goal": 1,
+  "furthest_ff_reference_state_reached": 14,
+  "goal_distance_feedback": false,
+  "immediate_undo_rejections": 0,
+  "initial_distance_to_goal": 15,
+  "input_tokens": null,
+  "invalid_actions": 38,
+  "invalid_domain_actions": 0,
+  "model": "random",
+  "model_config": {
+    "base_seed": 42,
+    "enforce_goal_distance": true,
+    "goal_distance_feedback": false,
+    "selection_policy": "uniform_legal_moves"
+  },
+  "normalized_ff_reference_state_progress": 0.9333333333333333,
+  "num_disks": 4,
+  "output_tokens": null,
+  "problem": "hanoi-4",
+  "random_seed": 45,
+  "repeated_disk_rejections": 0,
+  "run_id": "04_disks_distance_enforcement_random-004",
+  "success": false,
+  "success_at_turn_budgets": {
+    "1x": {
+      "success": false,
+      "turn_budget": 15
+    },
+    "2x": {
+      "success": false,
+      "turn_budget": 30
+    },
+    "4x": {
+      "success": false,
+      "turn_budget": 60
+    },
+    "8x": {
+      "success": null,
+      "turn_budget": 120
+    }
+  },
+  "syntax_errors": 0,
+  "termination_reason": "MAX_TURNS_REACHED",
+  "total_tokens": null,
+  "total_turns": 60,
+  "trajectory_reference_plan_efficiency_ratio": 1.4666666666666666
+}

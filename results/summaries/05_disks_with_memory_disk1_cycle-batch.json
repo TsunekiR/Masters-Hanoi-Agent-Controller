@@ -1,0 +1,79 @@
+{
+  "averages": {
+    "empty_responses": 0.0,
+    "executed_actions": 123.9,
+    "ff_plan_mismatches": 0.0,
+    "furthest_ff_reference_state_reached": 20.0,
+    "input_tokens": 41309.0,
+    "invalid_actions": 0.1,
+    "invalid_domain_actions": 0.1,
+    "normalized_ff_reference_state_progress": 0.6451612903225806,
+    "output_tokens": 75781.8,
+    "syntax_errors": 0.0,
+    "total_tokens": 117090.8,
+    "total_turns": 124.0,
+    "total_turns_successful_runs": null,
+    "trajectory_reference_plan_efficiency_ratio": 3.9967741935483874
+  },
+  "batch_run_id": "05_disks_with_memory_disk1_cycle",
+  "condition": "symbolic_validator",
+  "domain": "hanoi",
+  "experiment_id": "phase1",
+  "ff_reference_state_count": 31,
+  "model": "gpt-5-mini",
+  "model_config": {
+    "feedback_mode": "disk1_cycle",
+    "include_recent_valid_moves": true,
+    "max_output_tokens": 4096,
+    "prompt_mode": "full_natural_language",
+    "reasoning_effort": "low",
+    "temperature": null
+  },
+  "num_disks": 5,
+  "num_runs": 10,
+  "problem": "hanoi-5",
+  "run_ids": [
+    "05_disks_with_memory_disk1_cycle-001",
+    "05_disks_with_memory_disk1_cycle-002",
+    "05_disks_with_memory_disk1_cycle-003",
+    "05_disks_with_memory_disk1_cycle-004",
+    "05_disks_with_memory_disk1_cycle-005",
+    "05_disks_with_memory_disk1_cycle-006",
+    "05_disks_with_memory_disk1_cycle-007",
+    "05_disks_with_memory_disk1_cycle-008",
+    "05_disks_with_memory_disk1_cycle-009",
+    "05_disks_with_memory_disk1_cycle-010"
+  ],
+  "success_at_turn_budgets": {
+    "1x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 31,
+      "unknown_runs": 0
+    },
+    "2x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 62,
+      "unknown_runs": 0
+    },
+    "4x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 124,
+      "unknown_runs": 0
+    },
+    "8x": {
+      "evaluated_runs": 0,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 248,
+      "unknown_runs": 10
+    }
+  },
+  "success_rate": 0.0,
+  "successful_runs": 0
+}

@@ -1,0 +1,101 @@
+{
+  "averages": {
+    "distance_increase_rejections": 88.8,
+    "distance_increasing_moves": 0.0,
+    "distance_reducing_moves": 63.0,
+    "empty_responses": 0.0,
+    "equal_distance_moves": 45.0,
+    "executed_actions": 108.0,
+    "ff_plan_mismatches": 0.0,
+    "final_distance_to_goal": 0.0,
+    "furthest_ff_reference_state_reached": 63.0,
+    "immediate_undo_rejections": 0.0,
+    "initial_distance_to_goal": 63.0,
+    "input_tokens": null,
+    "invalid_actions": 88.8,
+    "invalid_domain_actions": 0.0,
+    "normalized_ff_reference_state_progress": 1.0,
+    "output_tokens": null,
+    "repeated_disk_rejections": 0.0,
+    "syntax_errors": 0.0,
+    "total_tokens": null,
+    "total_turns": 196.8,
+    "total_turns_successful_runs": 196.8,
+    "trajectory_reference_plan_efficiency_ratio": 1.7142857142857142
+  },
+  "batch_run_id": "06_disks_distance_enforcement_random",
+  "condition": "symbolic_validator",
+  "domain": "hanoi",
+  "enforce_goal_distance": true,
+  "enforce_no_repeat_disk": false,
+  "enforce_no_undo": false,
+  "experiment_id": "phase1",
+  "ff_reference_state_count": 63,
+  "goal_distance_feedback": false,
+  "model": "random",
+  "model_config": {
+    "base_seed": 42,
+    "enforce_goal_distance": true,
+    "goal_distance_feedback": false,
+    "selection_policy": "uniform_legal_moves"
+  },
+  "num_disks": 6,
+  "num_runs": 10,
+  "problem": "hanoi-6",
+  "random_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51
+  ],
+  "run_ids": [
+    "06_disks_distance_enforcement_random-001",
+    "06_disks_distance_enforcement_random-002",
+    "06_disks_distance_enforcement_random-003",
+    "06_disks_distance_enforcement_random-004",
+    "06_disks_distance_enforcement_random-005",
+    "06_disks_distance_enforcement_random-006",
+    "06_disks_distance_enforcement_random-007",
+    "06_disks_distance_enforcement_random-008",
+    "06_disks_distance_enforcement_random-009",
+    "06_disks_distance_enforcement_random-010"
+  ],
+  "success_at_turn_budgets": {
+    "1x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 63,
+      "unknown_runs": 0
+    },
+    "2x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 126,
+      "unknown_runs": 0
+    },
+    "4x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 252,
+      "unknown_runs": 0
+    },
+    "8x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 504,
+      "unknown_runs": 0
+    }
+  },
+  "success_rate": 1.0,
+  "successful_runs": 10
+}

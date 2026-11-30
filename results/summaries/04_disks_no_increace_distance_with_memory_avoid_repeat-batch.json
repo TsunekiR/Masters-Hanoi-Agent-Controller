@@ -1,0 +1,86 @@
+{
+  "averages": {
+    "distance_increase_rejections": 2.5,
+    "distance_reducing_moves": 15.0,
+    "empty_responses": 0.0,
+    "equal_distance_moves": 3.6,
+    "executed_actions": 18.6,
+    "ff_plan_mismatches": 0.0,
+    "final_distance_to_goal": 0.0,
+    "furthest_ff_reference_state_reached": 15.0,
+    "initial_distance_to_goal": 15.0,
+    "input_tokens": 5692.4,
+    "invalid_actions": 2.6,
+    "invalid_domain_actions": 0.1,
+    "normalized_ff_reference_state_progress": 1.0,
+    "output_tokens": 10926.7,
+    "syntax_errors": 0.0,
+    "total_tokens": 16619.1,
+    "total_turns": 21.2,
+    "total_turns_successful_runs": 21.2,
+    "trajectory_reference_plan_efficiency_ratio": 1.24
+  },
+  "batch_run_id": "04_disks_no_increace_distance_with_memory_avoid_repeat",
+  "condition": "symbolic_validator",
+  "domain": "hanoi",
+  "enforce_goal_distance": true,
+  "experiment_id": "phase1",
+  "ff_reference_state_count": 15,
+  "model": "gpt-5-mini",
+  "model_config": {
+    "enforce_goal_distance": true,
+    "feedback_mode": "avoid_repeat_disk",
+    "include_recent_valid_moves": true,
+    "max_output_tokens": 4096,
+    "prompt_mode": "full_natural_language",
+    "reasoning_effort": "low",
+    "temperature": null
+  },
+  "num_disks": 4,
+  "num_runs": 10,
+  "problem": "hanoi-4",
+  "run_ids": [
+    "04_disks_no_increace_distance_with_memory_avoid_repeat-001",
+    "04_disks_no_increace_distance_with_memory_avoid_repeat-002",
+    "04_disks_no_increace_distance_with_memory_avoid_repeat-003",
+    "04_disks_no_increace_distance_with_memory_avoid_repeat-004",
+    "04_disks_no_increace_distance_with_memory_avoid_repeat-005",
+    "04_disks_no_increace_distance_with_memory_avoid_repeat-006",
+    "04_disks_no_increace_distance_with_memory_avoid_repeat-007",
+    "04_disks_no_increace_distance_with_memory_avoid_repeat-008",
+    "04_disks_no_increace_distance_with_memory_avoid_repeat-009",
+    "04_disks_no_increace_distance_with_memory_avoid_repeat-010"
+  ],
+  "success_at_turn_budgets": {
+    "1x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.1,
+      "successful_runs": 1,
+      "turn_budget": 15,
+      "unknown_runs": 0
+    },
+    "2x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.9,
+      "successful_runs": 9,
+      "turn_budget": 30,
+      "unknown_runs": 0
+    },
+    "4x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 60,
+      "unknown_runs": 0
+    },
+    "8x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 120,
+      "unknown_runs": 0
+    }
+  },
+  "success_rate": 1.0,
+  "successful_runs": 10
+}

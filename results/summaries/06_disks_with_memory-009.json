@@ -1,0 +1,51 @@
+{
+  "condition": "symbolic_validator",
+  "domain": "hanoi",
+  "empty_responses": 0,
+  "executed_actions": 251,
+  "experiment_id": "phase1",
+  "ff_plan_mismatches": 0,
+  "ff_reference_plan_length": 63,
+  "ff_reference_state_count": 63,
+  "furthest_ff_reference_state_reached": 36,
+  "input_tokens": 66239,
+  "invalid_actions": 1,
+  "invalid_domain_actions": 1,
+  "model": "gpt-5-mini",
+  "model_config": {
+    "include_recent_valid_moves": true,
+    "max_output_tokens": 4096,
+    "prompt_mode": "full_natural_language",
+    "reasoning_effort": "low",
+    "temperature": null
+  },
+  "normalized_ff_reference_state_progress": 0.5714285714285714,
+  "num_disks": 6,
+  "output_tokens": 180156,
+  "problem": "hanoi-6",
+  "run_id": "06_disks_with_memory-009",
+  "success": false,
+  "success_at_turn_budgets": {
+    "1x": {
+      "success": false,
+      "turn_budget": 63
+    },
+    "2x": {
+      "success": false,
+      "turn_budget": 126
+    },
+    "4x": {
+      "success": false,
+      "turn_budget": 252
+    },
+    "8x": {
+      "success": null,
+      "turn_budget": 504
+    }
+  },
+  "syntax_errors": 0,
+  "termination_reason": "MAX_TURNS_REACHED",
+  "total_tokens": 246395,
+  "total_turns": 252,
+  "trajectory_reference_plan_efficiency_ratio": 3.984126984126984
+}

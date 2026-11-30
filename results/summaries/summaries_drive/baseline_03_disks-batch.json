@@ -1,0 +1,78 @@
+{
+  "averages": {
+    "empty_responses": 0.0,
+    "executed_actions": 10.1,
+    "ff_plan_mismatches": 0.0,
+    "furthest_ff_reference_state_reached": 7,
+    "input_tokens": 2180.4,
+    "invalid_actions": 0.1,
+    "invalid_domain_actions": 0.1,
+    "normalized_ff_reference_state_progress": 1.0,
+    "output_tokens": 5226.6,
+    "syntax_errors": 0.0,
+    "total_tokens": 7407.0,
+    "total_turns": 10.2,
+    "total_turns_successful_runs": 10.2,
+    "trajectory_reference_plan_efficiency_ratio": 1.4428571428571428
+  },
+  "batch_run_id": "baseline_03_disks",
+  "condition": "symbolic_validator",
+  "domain": "hanoi",
+  "experiment_id": "phase1",
+  "ff_reference_state_count": 7,
+  "model": "gpt-5-mini",
+  "model_config": {
+    "include_recent_valid_moves": false,
+    "max_output_tokens": 4096,
+    "prompt_mode": "full_natural_language",
+    "reasoning_effort": "low",
+    "temperature": null
+  },
+  "num_disks": 3,
+  "num_runs": 10,
+  "problem": "hanoi-3",
+  "run_ids": [
+    "baseline_03_disks-001",
+    "baseline_03_disks-002",
+    "baseline_03_disks-003",
+    "baseline_03_disks-004",
+    "baseline_03_disks-005",
+    "baseline_03_disks-006",
+    "baseline_03_disks-007",
+    "baseline_03_disks-008",
+    "baseline_03_disks-009",
+    "baseline_03_disks-010"
+  ],
+  "success_at_turn_budgets": {
+    "1x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.1,
+      "successful_runs": 1,
+      "turn_budget": 7,
+      "unknown_runs": 0
+    },
+    "2x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.8,
+      "successful_runs": 8,
+      "turn_budget": 14,
+      "unknown_runs": 0
+    },
+    "4x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 28,
+      "unknown_runs": 0
+    },
+    "8x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 56,
+      "unknown_runs": 0
+    }
+  },
+  "success_rate": 1.0,
+  "successful_runs": 10
+}

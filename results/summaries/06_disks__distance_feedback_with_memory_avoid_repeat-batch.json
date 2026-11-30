@@ -1,0 +1,89 @@
+{
+  "averages": {
+    "distance_increase_rejections": 0.0,
+    "distance_increasing_moves": 137.8,
+    "distance_reducing_moves": 167.0,
+    "empty_responses": 0.0,
+    "equal_distance_moves": 157.9,
+    "executed_actions": 462.7,
+    "ff_plan_mismatches": 0.0,
+    "final_distance_to_goal": 33.8,
+    "furthest_ff_reference_state_reached": 38.9,
+    "initial_distance_to_goal": 63.0,
+    "input_tokens": 133373.6,
+    "invalid_actions": 0.6,
+    "invalid_domain_actions": 0.6,
+    "normalized_ff_reference_state_progress": 0.6174603174603174,
+    "output_tokens": 251760.3,
+    "syntax_errors": 0.0,
+    "total_tokens": 385133.9,
+    "total_turns": 463.3,
+    "total_turns_successful_runs": 368.3333333333333,
+    "trajectory_reference_plan_efficiency_ratio": 7.344444444444444
+  },
+  "batch_run_id": "06_disks__distance_feedback_with_memory_avoid_repeat",
+  "condition": "symbolic_validator",
+  "domain": "hanoi",
+  "enforce_goal_distance": false,
+  "experiment_id": "phase1",
+  "ff_reference_state_count": 63,
+  "goal_distance_feedback": true,
+  "model": "gpt-5-mini",
+  "model_config": {
+    "enforce_goal_distance": false,
+    "feedback_mode": "avoid_repeat_disk",
+    "goal_distance_feedback": true,
+    "include_recent_valid_moves": true,
+    "max_output_tokens": 4096,
+    "prompt_mode": "full_natural_language",
+    "reasoning_effort": "low",
+    "temperature": null
+  },
+  "num_disks": 6,
+  "num_runs": 10,
+  "problem": "hanoi-6",
+  "run_ids": [
+    "06_disks__distance_feedback_with_memory_avoid_repeat-001",
+    "06_disks__distance_feedback_with_memory_avoid_repeat-002",
+    "06_disks__distance_feedback_with_memory_avoid_repeat-003",
+    "06_disks__distance_feedback_with_memory_avoid_repeat-004",
+    "06_disks__distance_feedback_with_memory_avoid_repeat-005",
+    "06_disks__distance_feedback_with_memory_avoid_repeat-006",
+    "06_disks__distance_feedback_with_memory_avoid_repeat-007",
+    "06_disks__distance_feedback_with_memory_avoid_repeat-008",
+    "06_disks__distance_feedback_with_memory_avoid_repeat-009",
+    "06_disks__distance_feedback_with_memory_avoid_repeat-010"
+  ],
+  "success_at_turn_budgets": {
+    "1x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 63,
+      "unknown_runs": 0
+    },
+    "2x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 126,
+      "unknown_runs": 0
+    },
+    "4x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 252,
+      "unknown_runs": 0
+    },
+    "8x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.3,
+      "successful_runs": 3,
+      "turn_budget": 504,
+      "unknown_runs": 0
+    }
+  },
+  "success_rate": 0.3,
+  "successful_runs": 3
+}

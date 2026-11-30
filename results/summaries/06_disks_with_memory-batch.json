@@ -1,0 +1,78 @@
+{
+  "averages": {
+    "empty_responses": 0.0,
+    "executed_actions": 251.4,
+    "ff_plan_mismatches": 0.0,
+    "furthest_ff_reference_state_reached": 18.3,
+    "input_tokens": 66243.4,
+    "invalid_actions": 0.6,
+    "invalid_domain_actions": 0.6,
+    "normalized_ff_reference_state_progress": 0.29047619047619044,
+    "output_tokens": 179582.5,
+    "syntax_errors": 0.0,
+    "total_tokens": 245825.9,
+    "total_turns": 252.0,
+    "total_turns_successful_runs": null,
+    "trajectory_reference_plan_efficiency_ratio": 3.9904761904761905
+  },
+  "batch_run_id": "06_disks_with_memory",
+  "condition": "symbolic_validator",
+  "domain": "hanoi",
+  "experiment_id": "phase1",
+  "ff_reference_state_count": 63,
+  "model": "gpt-5-mini",
+  "model_config": {
+    "include_recent_valid_moves": true,
+    "max_output_tokens": 4096,
+    "prompt_mode": "full_natural_language",
+    "reasoning_effort": "low",
+    "temperature": null
+  },
+  "num_disks": 6,
+  "num_runs": 10,
+  "problem": "hanoi-6",
+  "run_ids": [
+    "06_disks_with_memory-001",
+    "06_disks_with_memory-002",
+    "06_disks_with_memory-003",
+    "06_disks_with_memory-004",
+    "06_disks_with_memory-005",
+    "06_disks_with_memory-006",
+    "06_disks_with_memory-007",
+    "06_disks_with_memory-008",
+    "06_disks_with_memory-009",
+    "06_disks_with_memory-010"
+  ],
+  "success_at_turn_budgets": {
+    "1x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 63,
+      "unknown_runs": 0
+    },
+    "2x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 126,
+      "unknown_runs": 0
+    },
+    "4x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 252,
+      "unknown_runs": 0
+    },
+    "8x": {
+      "evaluated_runs": 0,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 504,
+      "unknown_runs": 10
+    }
+  },
+  "success_rate": 0.0,
+  "successful_runs": 0
+}

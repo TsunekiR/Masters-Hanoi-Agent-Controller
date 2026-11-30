@@ -1,0 +1,90 @@
+{
+  "averages": {
+    "distance_increase_rejections": 0.0,
+    "distance_increasing_moves": 0.0,
+    "distance_reducing_moves": 15.0,
+    "empty_responses": 0.0,
+    "equal_distance_moves": 0.0,
+    "executed_actions": 15.0,
+    "ff_plan_mismatches": 0.0,
+    "final_distance_to_goal": 0.0,
+    "furthest_ff_reference_state_reached": 15.0,
+    "initial_distance_to_goal": 15.0,
+    "input_tokens": 6673.0,
+    "invalid_actions": 0.0,
+    "invalid_domain_actions": 0.0,
+    "normalized_ff_reference_state_progress": 1.0,
+    "output_tokens": 3144.6,
+    "syntax_errors": 0.0,
+    "total_tokens": 9817.6,
+    "total_turns": 15.0,
+    "total_turns_successful_runs": 15.0,
+    "trajectory_reference_plan_efficiency_ratio": 1.0
+  },
+  "batch_run_id": "04_disks_natural_language_algorithm_with_memory",
+  "condition": "symbolic_validator",
+  "domain": "hanoi",
+  "enforce_goal_distance": false,
+  "experiment_id": "phase1",
+  "ff_reference_state_count": 15,
+  "goal_distance_feedback": false,
+  "model": "gpt-5-mini",
+  "model_config": {
+    "algorithm_move_counter": "goal_distance",
+    "enforce_goal_distance": false,
+    "feedback_mode": "baseline",
+    "goal_distance_feedback": false,
+    "include_recent_valid_moves": true,
+    "max_output_tokens": 4096,
+    "prompt_mode": "natural_language_algorithm",
+    "reasoning_effort": "low",
+    "temperature": null
+  },
+  "num_disks": 4,
+  "num_runs": 10,
+  "problem": "hanoi-4",
+  "run_ids": [
+    "04_disks_natural_language_algorithm_with_memory-001",
+    "04_disks_natural_language_algorithm_with_memory-002",
+    "04_disks_natural_language_algorithm_with_memory-003",
+    "04_disks_natural_language_algorithm_with_memory-004",
+    "04_disks_natural_language_algorithm_with_memory-005",
+    "04_disks_natural_language_algorithm_with_memory-006",
+    "04_disks_natural_language_algorithm_with_memory-007",
+    "04_disks_natural_language_algorithm_with_memory-008",
+    "04_disks_natural_language_algorithm_with_memory-009",
+    "04_disks_natural_language_algorithm_with_memory-010"
+  ],
+  "success_at_turn_budgets": {
+    "1x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 15,
+      "unknown_runs": 0
+    },
+    "2x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 30,
+      "unknown_runs": 0
+    },
+    "4x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 60,
+      "unknown_runs": 0
+    },
+    "8x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 120,
+      "unknown_runs": 0
+    }
+  },
+  "success_rate": 1.0,
+  "successful_runs": 10
+}

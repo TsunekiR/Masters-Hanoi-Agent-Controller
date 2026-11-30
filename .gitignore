@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+single-agent/
+build/
+dist/
+*.egg-info/
+key.txt
+.env
+.env.*
+!.env.example
+/FF-v2.3/ff
+/FF-v2.3/*.o
+/FF-v2.3/*.tab.c
+/FF-v2.3/lex.*.c

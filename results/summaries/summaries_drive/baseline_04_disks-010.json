@@ -1,0 +1,50 @@
+{
+  "condition": "symbolic_validator",
+  "domain": "hanoi",
+  "empty_responses": 0,
+  "executed_actions": 60,
+  "experiment_id": "phase1",
+  "ff_plan_mismatches": 0,
+  "ff_reference_plan_length": 15,
+  "ff_reference_state_count": 15,
+  "furthest_ff_reference_state_reached": 7,
+  "input_tokens": 13146,
+  "invalid_actions": 0,
+  "invalid_domain_actions": 0,
+  "model": "gpt-5-mini",
+  "model_config": {
+    "max_output_tokens": 4096,
+    "prompt_mode": "full_natural_language",
+    "reasoning_effort": "low",
+    "temperature": null
+  },
+  "normalized_ff_reference_state_progress": 0.4666666666666667,
+  "num_disks": 4,
+  "output_tokens": 47559,
+  "problem": "hanoi-4",
+  "run_id": "baseline_04_disks-010",
+  "success": false,
+  "success_at_turn_budgets": {
+    "1x": {
+      "success": false,
+      "turn_budget": 15
+    },
+    "2x": {
+      "success": false,
+      "turn_budget": 30
+    },
+    "4x": {
+      "success": false,
+      "turn_budget": 60
+    },
+    "8x": {
+      "success": null,
+      "turn_budget": 120
+    }
+  },
+  "syntax_errors": 0,
+  "termination_reason": "MAX_TURNS_REACHED",
+  "total_tokens": 60705,
+  "total_turns": 60,
+  "trajectory_reference_plan_efficiency_ratio": 4.0
+}

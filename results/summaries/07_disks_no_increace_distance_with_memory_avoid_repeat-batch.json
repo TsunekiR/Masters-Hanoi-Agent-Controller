@@ -1,0 +1,93 @@
+{
+  "averages": {
+    "distance_increase_rejections": 25.0,
+    "distance_increasing_moves": 0.0,
+    "distance_reducing_moves": 127.0,
+    "empty_responses": 0.0,
+    "equal_distance_moves": 65.0,
+    "executed_actions": 192.0,
+    "ff_plan_mismatches": 0.0,
+    "final_distance_to_goal": 0.0,
+    "furthest_ff_reference_state_reached": 127.0,
+    "immediate_undo_rejections": 0.0,
+    "initial_distance_to_goal": 127.0,
+    "input_tokens": 62536.3,
+    "invalid_actions": 25.2,
+    "invalid_domain_actions": 0.2,
+    "normalized_ff_reference_state_progress": 1.0,
+    "output_tokens": 130765.7,
+    "repeated_disk_rejections": 0.0,
+    "syntax_errors": 0.0,
+    "total_tokens": 193302.0,
+    "total_turns": 217.2,
+    "total_turns_successful_runs": 217.2,
+    "trajectory_reference_plan_efficiency_ratio": 1.5118110236220472
+  },
+  "batch_run_id": "07_disks_no_increace_distance_with_memory_avoid_repeat",
+  "condition": "symbolic_validator",
+  "domain": "hanoi",
+  "enforce_goal_distance": true,
+  "enforce_no_repeat_disk": false,
+  "enforce_no_undo": false,
+  "experiment_id": "phase1",
+  "ff_reference_state_count": 127,
+  "goal_distance_feedback": false,
+  "model": "gpt-5-mini",
+  "model_config": {
+    "enforce_goal_distance": true,
+    "feedback_mode": "avoid_repeat_disk",
+    "goal_distance_feedback": false,
+    "include_recent_valid_moves": true,
+    "max_output_tokens": 4096,
+    "prompt_mode": "full_natural_language",
+    "reasoning_effort": "low",
+    "temperature": null
+  },
+  "num_disks": 7,
+  "num_runs": 10,
+  "problem": "hanoi-7",
+  "run_ids": [
+    "07_disks_no_increace_distance_with_memory_avoid_repeat-001",
+    "07_disks_no_increace_distance_with_memory_avoid_repeat-002",
+    "07_disks_no_increace_distance_with_memory_avoid_repeat-003",
+    "07_disks_no_increace_distance_with_memory_avoid_repeat-004",
+    "07_disks_no_increace_distance_with_memory_avoid_repeat-005",
+    "07_disks_no_increace_distance_with_memory_avoid_repeat-006",
+    "07_disks_no_increace_distance_with_memory_avoid_repeat-007",
+    "07_disks_no_increace_distance_with_memory_avoid_repeat-008",
+    "07_disks_no_increace_distance_with_memory_avoid_repeat-009",
+    "07_disks_no_increace_distance_with_memory_avoid_repeat-010"
+  ],
+  "success_at_turn_budgets": {
+    "1x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 127,
+      "unknown_runs": 0
+    },
+    "2x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 254,
+      "unknown_runs": 0
+    },
+    "4x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 508,
+      "unknown_runs": 0
+    },
+    "8x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 1016,
+      "unknown_runs": 0
+    }
+  },
+  "success_rate": 1.0,
+  "successful_runs": 10
+}

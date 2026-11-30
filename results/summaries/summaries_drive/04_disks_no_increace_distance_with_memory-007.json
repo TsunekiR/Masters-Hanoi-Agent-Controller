@@ -1,0 +1,59 @@
+{
+  "condition": "symbolic_validator",
+  "distance_increase_rejections": 5,
+  "distance_reducing_moves": 15,
+  "domain": "hanoi",
+  "empty_responses": 0,
+  "enforce_goal_distance": true,
+  "equal_distance_moves": 1,
+  "executed_actions": 16,
+  "experiment_id": "phase1",
+  "ff_plan_mismatches": 0,
+  "ff_reference_plan_length": 15,
+  "ff_reference_state_count": 15,
+  "final_distance_to_goal": 0,
+  "furthest_ff_reference_state_reached": 15,
+  "initial_distance_to_goal": 15,
+  "input_tokens": 5404,
+  "invalid_actions": 5,
+  "invalid_domain_actions": 0,
+  "model": "gpt-5-mini",
+  "model_config": {
+    "enforce_goal_distance": true,
+    "feedback_mode": "baseline",
+    "include_recent_valid_moves": true,
+    "max_output_tokens": 4096,
+    "prompt_mode": "full_natural_language",
+    "reasoning_effort": "low",
+    "temperature": null
+  },
+  "normalized_ff_reference_state_progress": 1.0,
+  "num_disks": 4,
+  "output_tokens": 12621,
+  "problem": "hanoi-4",
+  "run_id": "04_disks_no_increace_distance_with_memory-007",
+  "success": true,
+  "success_at_turn_budgets": {
+    "1x": {
+      "success": false,
+      "turn_budget": 15
+    },
+    "2x": {
+      "success": true,
+      "turn_budget": 30
+    },
+    "4x": {
+      "success": true,
+      "turn_budget": 60
+    },
+    "8x": {
+      "success": true,
+      "turn_budget": 120
+    }
+  },
+  "syntax_errors": 0,
+  "termination_reason": "GOAL_REACHED",
+  "total_tokens": 18025,
+  "total_turns": 21,
+  "trajectory_reference_plan_efficiency_ratio": 1.0666666666666667
+}

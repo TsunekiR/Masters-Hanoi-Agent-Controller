@@ -1,0 +1,77 @@
+{
+  "averages": {
+    "empty_responses": 0.0,
+    "executed_actions": 119.7,
+    "ff_plan_mismatches": 0.0,
+    "furthest_ff_reference_state_reached": 17.4,
+    "input_tokens": 26963.8,
+    "invalid_actions": 0.1,
+    "invalid_domain_actions": 0.1,
+    "normalized_ff_reference_state_progress": 0.5612903225806452,
+    "output_tokens": 82590.0,
+    "syntax_errors": 0.0,
+    "total_tokens": 109553.8,
+    "total_turns": 119.8,
+    "total_turns_successful_runs": 103.0,
+    "trajectory_reference_plan_efficiency_ratio": 3.8612903225806448
+  },
+  "batch_run_id": "baseline_05_disks",
+  "condition": "symbolic_validator",
+  "domain": "hanoi",
+  "experiment_id": "phase1",
+  "ff_reference_state_count": 31,
+  "model": "gpt-5-mini",
+  "model_config": {
+    "max_output_tokens": 4096,
+    "prompt_mode": "full_natural_language",
+    "reasoning_effort": "low",
+    "temperature": null
+  },
+  "num_disks": 5,
+  "num_runs": 10,
+  "problem": "hanoi-5",
+  "run_ids": [
+    "baseline_05_disks-001",
+    "baseline_05_disks-002",
+    "baseline_05_disks-003",
+    "baseline_05_disks-004",
+    "baseline_05_disks-005",
+    "baseline_05_disks-006",
+    "baseline_05_disks-007",
+    "baseline_05_disks-008",
+    "baseline_05_disks-009",
+    "baseline_05_disks-010"
+  ],
+  "success_at_turn_budgets": {
+    "1x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 31,
+      "unknown_runs": 0
+    },
+    "2x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 62,
+      "unknown_runs": 0
+    },
+    "4x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.2,
+      "successful_runs": 2,
+      "turn_budget": 124,
+      "unknown_runs": 0
+    },
+    "8x": {
+      "evaluated_runs": 2,
+      "success_rate": 0.2,
+      "successful_runs": 2,
+      "turn_budget": 248,
+      "unknown_runs": 8
+    }
+  },
+  "success_rate": 0.2,
+  "successful_runs": 2
+}

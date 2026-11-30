@@ -1,0 +1,93 @@
+{
+  "averages": {
+    "distance_increase_rejections": 0.0,
+    "distance_increasing_moves": 5.6,
+    "distance_reducing_moves": 19.2,
+    "empty_responses": 0.7,
+    "equal_distance_moves": 6.5,
+    "executed_actions": 31.3,
+    "ff_plan_mismatches": 0.0,
+    "final_distance_to_goal": 1.4,
+    "furthest_ff_reference_state_reached": 14.2,
+    "immediate_undo_rejections": 0.0,
+    "initial_distance_to_goal": 15.0,
+    "input_tokens": 17320.1,
+    "invalid_actions": 3.9,
+    "invalid_domain_actions": 3.9,
+    "normalized_ff_reference_state_progress": 0.9466666666666667,
+    "output_tokens": 49158.1,
+    "repeated_disk_rejections": 0.0,
+    "syntax_errors": 0.0,
+    "total_tokens": 66478.2,
+    "total_turns": 35.9,
+    "total_turns_successful_runs": 29.875,
+    "trajectory_reference_plan_efficiency_ratio": 2.086666666666667
+  },
+  "batch_run_id": "04_disks_recursive_code_distance_feedback",
+  "condition": "symbolic_validator",
+  "domain": "hanoi",
+  "enforce_goal_distance": false,
+  "enforce_no_repeat_disk": false,
+  "enforce_no_undo": false,
+  "experiment_id": "phase1",
+  "ff_reference_state_count": 15,
+  "goal_distance_feedback": true,
+  "model": "gpt-5-mini",
+  "model_config": {
+    "enforce_goal_distance": false,
+    "feedback_mode": "baseline",
+    "goal_distance_feedback": true,
+    "include_recent_valid_moves": false,
+    "max_output_tokens": 4096,
+    "prompt_mode": "recursive_code",
+    "reasoning_effort": "low",
+    "temperature": null
+  },
+  "num_disks": 4,
+  "num_runs": 10,
+  "problem": "hanoi-4",
+  "run_ids": [
+    "04_disks_recursive_code_distance_feedback-001",
+    "04_disks_recursive_code_distance_feedback-002",
+    "04_disks_recursive_code_distance_feedback-003",
+    "04_disks_recursive_code_distance_feedback-004",
+    "04_disks_recursive_code_distance_feedback-005",
+    "04_disks_recursive_code_distance_feedback-006",
+    "04_disks_recursive_code_distance_feedback-007",
+    "04_disks_recursive_code_distance_feedback-008",
+    "04_disks_recursive_code_distance_feedback-009",
+    "04_disks_recursive_code_distance_feedback-010"
+  ],
+  "success_at_turn_budgets": {
+    "1x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 15,
+      "unknown_runs": 0
+    },
+    "2x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.5,
+      "successful_runs": 5,
+      "turn_budget": 30,
+      "unknown_runs": 0
+    },
+    "4x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.8,
+      "successful_runs": 8,
+      "turn_budget": 60,
+      "unknown_runs": 0
+    },
+    "8x": {
+      "evaluated_runs": 8,
+      "success_rate": 0.8,
+      "successful_runs": 8,
+      "turn_budget": 120,
+      "unknown_runs": 2
+    }
+  },
+  "success_rate": 0.8,
+  "successful_runs": 8
+}
