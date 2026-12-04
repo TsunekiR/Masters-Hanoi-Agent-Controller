@@ -4,7 +4,7 @@ from collections.abc import Iterable
 from random import Random
 from typing import Protocol
 
-from .models import GroundAction, Observation
+from .models import GroundAction, Observation, StepError
 
 _STATIC_PREDICATES = {"smaller"}
 
@@ -23,19 +23,46 @@ class ScriptedAgent:
 
 
 class RandomAgent:
-    def __init__(self, actions: Iterable[GroundAction], *, seed: int | None = None) -> None:
+    def __init__(
+        self, actions: Iterable[GroundAction], *, seed: int | None = None,
+        avoid_rejected_distance_moves: bool = False,
+        avoid_undo_moves: bool = False,
+    ) -> None:
         self._actions = tuple(sorted(actions, key=lambda action: action.key))
         self._random = Random(seed)
+        self._avoid_rejected_distance_moves = avoid_rejected_distance_moves
+        self._blocked_board_moves = set()
+        self._avoid_undo_moves = avoid_undo_moves
+        self._board_before_last_move = None
 
     def next_action(self, observation: Observation) -> str | None:
         current_board = observation.current_state
-        legal_moves = []
-        for action in self._actions:
-            if action.preconditions <= current_board and not action.negative_preconditions & current_board:
-                legal_moves.append(action)
-        if not legal_moves:
+        last_result = observation.previous_result
+        if last_result is not None:
+            if self._avoid_undo_moves and last_result.valid:
+                self._board_before_last_move = last_result.state_before
+            if self._avoid_rejected_distance_moves and last_result.error == StepError.DISTANCE_INCREASE:
+                if last_result.action is not None:
+                    blocked_move = (last_result.state_before, last_result.action.key)
+                    self._blocked_board_moves.add(blocked_move)
+
+        available_moves = []
+        for move in self._actions:
+            if not move.preconditions <= current_board:
+                continue
+            if move.negative_preconditions & current_board:
+                continue
+            if (current_board, move.key) in self._blocked_board_moves:
+                continue
+            if self._avoid_undo_moves:
+                next_board = frozenset((current_board - move.delete_effects) | move.add_effects)
+                if next_board == self._board_before_last_move:
+                    continue
+            available_moves.append(move)
+
+        if not available_moves:
             return None
-        return self._random.choice(legal_moves).to_pddl()
+        return self._random.choice(available_moves).to_pddl()
 
 
 class ManualAgent:

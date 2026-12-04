@@ -248,6 +248,8 @@ def batch_summary_record(summaries: list[dict[str, Any]], *, batch_run_id: str) 
         "goal_distance_feedback": first.get("goal_distance_feedback", False),
         "enforce_no_undo": first.get("enforce_no_undo", False),
         "enforce_no_repeat_disk": first.get("enforce_no_repeat_disk", False),
+        "avoid_rejected_distance_moves": first.get("avoid_rejected_distance_moves", False),
+        "avoid_undo_moves": first.get("avoid_undo_moves", False),
         "ff_reference_state_count": first.get("ff_reference_state_count"),
         "averages": {
             **{key: _mean_summary_field(summaries, key) for key in (

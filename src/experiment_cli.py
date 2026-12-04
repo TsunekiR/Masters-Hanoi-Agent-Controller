@@ -22,6 +22,14 @@ def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(description="Run scripted, random, or OpenAI planning experiments and write JSON logs.")
     parser.add_argument("--agent", choices=("scripted", "random", "openai"), default="scripted")
     parser.add_argument(
+        "--avoid-undo-moves", action="store_true",
+        help="Random agent: exclude reversals of the last executed move before selection, without spending turns on undo attempts.",
+    )
+    parser.add_argument(
+        "--avoid-rejected-distance-moves", action="store_true",
+        help="Random agent: remember distance-increase rejections per board and never propose them there again. Requires --enforce-goal-distance.",
+    )
+    parser.add_argument(
         "--seed", type=int,
         help="Random-agent base seed. Batch run i uses seed + i, starting at zero; default: unseeded.",
     )

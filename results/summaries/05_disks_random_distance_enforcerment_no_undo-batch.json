@@ -1,0 +1,105 @@
+{
+  "averages": {
+    "distance_increase_rejections": 20.6,
+    "distance_increasing_moves": 0.0,
+    "distance_reducing_moves": 31.0,
+    "empty_responses": 0.0,
+    "equal_distance_moves": 9.5,
+    "executed_actions": 40.5,
+    "ff_plan_mismatches": 0.0,
+    "final_distance_to_goal": 0.0,
+    "furthest_ff_reference_state_reached": null,
+    "immediate_undo_rejections": 0.0,
+    "initial_distance_to_goal": 31.0,
+    "input_tokens": null,
+    "invalid_actions": 20.6,
+    "invalid_domain_actions": 0.0,
+    "normalized_ff_reference_state_progress": null,
+    "output_tokens": null,
+    "repeated_disk_rejections": 0.0,
+    "syntax_errors": 0.0,
+    "total_tokens": null,
+    "total_turns": 61.1,
+    "total_turns_successful_runs": 61.1,
+    "trajectory_reference_plan_efficiency_ratio": null
+  },
+  "avoid_rejected_distance_moves": false,
+  "avoid_undo_moves": true,
+  "batch_run_id": "05_disks_random_distance_enforcerment_no_undo",
+  "condition": "symbolic_validator",
+  "domain": "hanoi",
+  "enforce_goal_distance": true,
+  "enforce_no_repeat_disk": false,
+  "enforce_no_undo": false,
+  "experiment_id": "phase1",
+  "ff_reference_state_count": null,
+  "goal_distance_feedback": false,
+  "model": "random",
+  "model_config": {
+    "avoid_rejected_distance_moves": false,
+    "avoid_undo_moves": true,
+    "base_seed": null,
+    "enforce_goal_distance": true,
+    "goal_distance_feedback": false,
+    "selection_policy": "uniform_legal_moves_excluding_undo_moves"
+  },
+  "num_disks": 5,
+  "num_runs": 10,
+  "problem": "hanoi-5",
+  "random_seeds": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+  ],
+  "run_ids": [
+    "05_disks_random_distance_enforcerment_no_undo-001",
+    "05_disks_random_distance_enforcerment_no_undo-002",
+    "05_disks_random_distance_enforcerment_no_undo-003",
+    "05_disks_random_distance_enforcerment_no_undo-004",
+    "05_disks_random_distance_enforcerment_no_undo-005",
+    "05_disks_random_distance_enforcerment_no_undo-006",
+    "05_disks_random_distance_enforcerment_no_undo-007",
+    "05_disks_random_distance_enforcerment_no_undo-008",
+    "05_disks_random_distance_enforcerment_no_undo-009",
+    "05_disks_random_distance_enforcerment_no_undo-010"
+  ],
+  "success_at_turn_budgets": {
+    "1x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.0,
+      "successful_runs": 0,
+      "turn_budget": 31,
+      "unknown_runs": 0
+    },
+    "2x": {
+      "evaluated_runs": 10,
+      "success_rate": 0.7,
+      "successful_runs": 7,
+      "turn_budget": 62,
+      "unknown_runs": 0
+    },
+    "4x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 124,
+      "unknown_runs": 0
+    },
+    "8x": {
+      "evaluated_runs": 10,
+      "success_rate": 1.0,
+      "successful_runs": 10,
+      "turn_budget": 248,
+      "unknown_runs": 0
+    }
+  },
+  "success_rate": 1.0,
+  "successful_runs": 10
+}

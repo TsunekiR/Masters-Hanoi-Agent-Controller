@@ -30,6 +30,11 @@ KNOWN_HANOI3_PLAN = (
 def run_experiments(args: Any) -> Iterator[dict[str, Any]]:
     if args.num_runs < 1:
         raise ValueError("--num-runs must be at least 1")
+    if getattr(args, "avoid_undo_moves", False) and args.agent != "random":
+        raise ValueError("--avoid-undo-moves requires --agent random.")
+    if getattr(args, "avoid_rejected_distance_moves", False):
+        if args.agent != "random" or not args.enforce_goal_distance:
+            raise ValueError("--avoid-rejected-distance-moves requires --agent random and --enforce-goal-distance.")
     if getattr(args, "seed", None) is not None and args.agent != "random":
         raise ValueError("--seed requires --agent random.")
     if args.enforce_goal_distance and args.enforce_ff_plan:
@@ -130,6 +135,8 @@ def run_experiments(args: Any) -> Iterator[dict[str, Any]]:
         run_summary["enforce_no_repeat_disk"] = hanoi_env.enforce_no_repeat_disk
         if args.agent == "random":
             run_summary["random_seed"] = random_seed
+            run_summary["avoid_rejected_distance_moves"] = getattr(args, "avoid_rejected_distance_moves", False)
+            run_summary["avoid_undo_moves"] = getattr(args, "avoid_undo_moves", False)
         if hanoi_env.initial_distance_to_goal is not None:
             run_summary["initial_distance_to_goal"] = initial_goal_distance
             run_summary["final_distance_to_goal"] = hanoi_env.distance_to_goal
@@ -170,7 +177,11 @@ def _load_actions(args: Any) -> tuple[str, ...]:
 
 def _build_agent(args: Any, problem_path: Path, task, environment: SymbolicEnvironment, *, random_seed=None):
     if args.agent == "random":
-        return RandomAgent(environment.actions.values(), seed=random_seed)
+        return RandomAgent(
+            environment.actions.values(), seed=random_seed,
+            avoid_rejected_distance_moves=getattr(args, "avoid_rejected_distance_moves", False),
+            avoid_undo_moves=getattr(args, "avoid_undo_moves", False),
+        )
     if args.agent == "openai":
         return OpenAIChatAgent(
             domain_path=args.domain_path,
@@ -201,8 +212,17 @@ def _model_config(args: Any) -> dict[str, object]:
         if getattr(args, key, False)
     }
     if args.agent == "random":
+        remember_distance_rejections = getattr(args, "avoid_rejected_distance_moves", False)
+        skip_undo_moves = getattr(args, "avoid_undo_moves", False)
+        random_move_policy = "uniform_legal_moves"
+        if remember_distance_rejections:
+            random_move_policy += "_excluding_known_distance_rejections"
+        if skip_undo_moves:
+            random_move_policy += "_excluding_undo_moves"
         return {
-            "selection_policy": "uniform_legal_moves",
+            "selection_policy": random_move_policy,
+            "avoid_rejected_distance_moves": remember_distance_rejections,
+            "avoid_undo_moves": skip_undo_moves,
             "base_seed": getattr(args, "seed", None),
             "enforce_goal_distance": args.enforce_goal_distance,
             "goal_distance_feedback": args.goal_distance_feedback,
