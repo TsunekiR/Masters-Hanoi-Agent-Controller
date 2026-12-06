@@ -1,0 +1,166 @@
+experiment_name,model,num_disks,num_runs,max_output_tokens,success_rate,success_rate_at_1x,success_rate_at_2x,success_rate_at_4x,success_rate_at_8x,avg_furthest_ff_reference_state_reached,avg_normalized_ff_reference_state_progress,avg_executed_actions,avg_distance_reducing_steps,avg_normalized_distance_reducing_steps,avg_first_non_distance_reducing_move_turn,avg_invalid_domain_actions,avg_input_tokens,avg_output_tokens,avg_total_tokens,avg_total_turns,avg_total_turns_successful_runs
+03_disks__distance_feedback,gpt-5-mini,3,10,4096,0.9,0.1,0.8,0.9,,6.7,0.957142857143,12.6,8.5,0.774196081696,4,0.1,2828.3,5891,8719.3,12.7,11
+03_disks__distance_feedback_with_memory,gpt-5-mini,3,10,4096,1,0.2,0.8,1,,7,1,10.7,8.4,0.832786796537,4.5,0,2675.7,5674.5,8350.2,10.7,10.7
+03_disks__distance_feedback_with_memory_avoid_repeat,gpt-5-mini,3,10,4096,0.9,0.4,0.8,0.9,,6.5,0.928571428571,11.7,7.8,0.776984126984,4,0.1,3118.8,4988.5,8107.3,11.8,10
+03_disks_distance_enforcement_random,random,3,10,,0.8,0,0.3,0.8,,6.7,0.957142857143,11.7,6.7,0.373965149301,6.1,0,,,,19.8,17.75
+03_disks_natural_language_algorithm,gpt-5-mini,3,10,4096,1,1,1,1,,7,1,7,7,1,,0,2876.4,1607.1,4483.5,7,7
+03_disks_natural_language_algorithm_with_memory,gpt-5-mini,3,10,4096,1,1,1,1,,7,1,7,7,1,,0,3047,1617.3,4664.3,7,7
+03_disks_natural_language_guidance,gpt-5-mini,3,10,4096,0.8,0.1,0.2,0.8,,6.4,0.914285714286,19.6,10.9,0.602736060236,3.33333333333,0.2,5394,6876,12270,19.8,17.75
+03_disks_natural_language_guidance_with_memory,gpt-5-mini,3,10,4096,0.6,0.2,0.3,0.6,,6.2,0.885714285714,18.6,9.9,0.638492063492,5.75,0,5614.8,6323.1,11937.9,18.6,12.3333333333
+03_disks_natural_language_guidance_with_memory_distance_feedback,gpt-5-mini,3,10,4096,0.6,0.2,0.5,0.6,,6,0.857142857143,17.7,9.2,0.645222832723,4,0,5500.8,6001.2,11502,17.7,10.8333333333
+03_disks_no_increace_distance,gpt-5-mini,3,10,4096,1,0.4,1,1,,7,1,7.4,7,0.846136363636,5.5,0,1907.3,4325.7,6233,8.7,8.7
+03_disks_no_increace_distance_with_memory,gpt-5-mini,3,10,4096,1,0.1,1,1,,7,1,7.9,7,0.819444444444,3.57142857143,0,2118.3,3927,6045.3,8.7,8.7
+03_disks_no_increace_distance_with_memory_avoid_repeat,gpt-5-mini,3,10,4096,1,0.5,1,1,,7,1,7.8,7,0.908333333333,4.6,0,1969.8,3204.2,5174,7.8,7.8
+03_disks_no_repeat-disk_random,random,3,10,,0.1,0,0,0.1,,3.5,0.5,11.7,4.4,0.162577639752,6.1,0,,,,27.5,23
+03_disks_no_undo_random,random,3,10,,0.3,0,0,0.3,,3.9,0.557142857143,17.5,6.6,0.252639751553,2.4,0,,,,26.7,23.6666666667
+03_disks_random,random,3,10,,0.2,0,0.1,0.2,,4,0.571428571429,26.4,9.7,0.381593406593,1.6,0,,,,26.4,20
+03_disks_random_distance_enforcement_no_retry,random,3,10,,1,0,0.4,1,,7,1,11.6,7,0.471454933955,2.55555555556,0,,,,15.5,15.5
+03_disks_random_distance_enforcerment_no_undo,random,3,10,,1,0,0.9,1,,7,1,9.1,7,0.56083847525,3.28571428571,0,,,,12.8,12.8
+03_disks_recursive_code,gpt-5-mini,3,10,4096,0.9,0.5,0.9,0.9,,6.3,0.9,9.5,6.9,0.840476190476,4.6,0.7,4786.4,7291.3,12077.7,10.2,8.22222222222
+03_disks_recursive_code_distance_enforcement,gpt-5-mini,3,10,4096,1,0.9,1,1,,7,1,7,7,0.97,,0,3435.2,3395.7,6830.9,7.3,7.3
+03_disks_recursive_code_distance_enforcement_with_memory,gpt-5-mini,3,10,4096,1,1,1,1,,7,1,7,7,1,,0,3464.6,2503.7,5968.3,7,7
+03_disks_recursive_code_distance_feedback,gpt-5-mini,3,10,4096,1,1,1,1,,7,1,7,7,1,,0,3343.2,3035.6,6378.8,7,7
+03_disks_recursive_code_distance_feedback_with_memory,gpt-5-mini,3,10,4096,1,1,1,1,,7,1,7,7,1,,0,3526.2,2591.9,6118.1,7,7
+03_disks_recursive_code_with_memory,gpt-5-mini,3,10,4096,1,0.8,1,1,,7,1,7.2,7.1,0.976388888889,6,0.1,3611.5,2848.2,6459.7,7.3,7.3
+03_disks_with_memory,gpt-5-mini,3,10,4096,1,0,0.9,1,,7,1,10.6,8.1,0.78311965812,3.9,0,2562.8,5504.6,8067.4,10.6,10.6
+03_disks_with_memory_avoid_repeat,gpt-5-mini,3,10,4096,1,0.4,0.8,1,,7,1,12.2,8.2,0.76503968254,3.5,0.1,3145.6,5402.3,8547.9,12.3,12.3
+baseline_03_disks,gpt-5-mini,3,10,4096,1,0.1,0.8,1,,7,1,10.1,7.9,0.80148989899,3.88888888889,0.1,2180.4,5226.6,7407,10.2,10.2
+04_disks__distance_feedback,gpt-5-mini,4,10,4096,0.3,0,0,0.3,,8.9,0.593333333333,56.5,23.5,0.420852940228,3.3,0.2,12980.3,36116.8,49097.1,56.7,49
+04_disks__distance_feedback_with_memory,gpt-5-mini,4,10,4096,0.7,0,0.2,0.7,,11.9,0.793333333333,41.8,21.7,0.558442754747,3.7,0,10869.6,27277.8,38147.4,41.8,34
+04_disks__distance_feedback_with_memory_avoid_repeat,gpt-5-mini,4,10,4096,0.8,0,0.2,0.8,,13.2,0.88,45.3,22.3,0.530209555114,6.1,0,12430.8,23571.2,36002,45.3,41.625
+04_disks_distance_enforcement_random,random,4,10,,0.9,0,0,0.9,,14.9,0.993333333333,25.8,14.9,0.339926463269,4.8,0,,,,45,43.3333333333
+04_disks_natural_language_algorithm,gpt-5-mini,4,10,4096,1,1,1,1,,15,1,15,15,1,,0,6246.4,3159,9405.4,15,15
+04_disks_natural_language_algorithm_with_memory,gpt-5-mini,4,10,4096,1,1,1,1,,15,1,15,15,1,,0,6673,3144.6,9817.6,15,15
+04_disks_natural_language_guidance,gpt-5-mini,4,10,4096,0.3,0,0.1,0.3,,8.6,0.573333333333,52.7,23,0.469142279822,4.4,0,14657.4,14970.7,29628.1,52.7,35.6666666667
+04_disks_natural_language_guidance_with_memory,gpt-5-mini,4,10,4096,0,0,0,0,,7.9,0.526666666667,60,24.5,0.408333333333,5.2,0,18559.4,18826.6,37386,60,
+04_disks_natural_language_guidance_with_memory_distance_feedback,gpt-5-mini,4,10,4096,0.2,0.1,0.1,0.2,,9.2,0.613333333333,53.1,22.4,0.472777777778,5.11111111111,0,16937.4,16062.1,32999.5,53.1,25.5
+04_disks_no_increace_distance,gpt-5-mini,4,10,4096,1,0,1,1,,15,1,17.5,15,0.658440002027,7.11111111111,0,5319.2,14130.9,19450.1,23.3,23.3
+04_disks_no_increace_distance_with_memory,gpt-5-mini,4,10,4096,1,0,0.8,1,,15,1,16.6,15,0.649883295239,10.125,0,6358.5,14519.4,20877.9,24.4,24.4
+04_disks_no_increace_distance_with_memory_avoid_repeat,gpt-5-mini,4,10,4096,1,0.1,0.9,1,,15,1,18.6,15,0.755143279806,6.25,0.1,5692.4,10926.7,16619.1,21.2,21.2
+04_disks_no_repeat-disk_random,random,4,10,,0.1,0,0,0.1,,8.3,0.553333333333,26.3,11.1,0.188301886792,4.8,0,,,,59.3,53
+04_disks_no_undo_random,random,4,10,,0.1,0,0,0.1,,7.5,0.5,39.5,16,0.270555555556,2,0,,,,59.4,54
+04_disks_random,random,4,10,,0,0,0,0,,5.5,0.366666666667,60,21.6,0.36,1.6,0,,,,60,
+04_disks_random_distance_enforcement_no_retry,random,4,10,,1,0,0.3,1,,15,1,24.8,15,0.433244197939,2.5,0,,,,36.1,36.1
+04_disks_random_distance_enforcerment_no_undo,random,4,10,,1,0,0.6,1,,15,1,20.3,15,0.518530003708,5.2,0,,,,29.9,29.9
+04_disks_recursive_code,gpt-5-mini,4,10,4096,0.9,0,0.4,0.9,,14.6,0.973333333333,28.7,18.6,0.646981706827,8.85714285714,5.1,16126.5,45978.3,62104.8,33.9,31
+04_disks_recursive_code_distance_enforcement,gpt-5-mini,4,10,4096,1,0.2,1,1,,15,1,16.3,15,0.81488003096,9.25,1.2,9074.5,21489,30563.5,19,19
+04_disks_recursive_code_distance_enforcement_with_memory,gpt-5-mini,4,10,4096,1,0.1,1,1,,15,1,15.9,15,0.855933952528,8,0.4,8999.6,22900.8,31900.4,17.8,17.8
+04_disks_recursive_code_distance_feedback,gpt-5-mini,4,10,4096,0.8,0,0.5,0.8,,14.2,0.946666666667,31.3,19.2,0.646898514798,10,3.9,17320.1,49158.1,66478.2,35.9,29.875
+04_disks_recursive_code_distance_feedback_with_memory,gpt-5-mini,4,10,4096,1,0.1,0.8,1,,15,1,20.3,16.3,0.832835009271,10.8,1,11240.2,29450.8,40691,21.9,21.9
+04_disks_recursive_code_with_memory,gpt-5-mini,4,10,4096,1,0.2,0.7,1,,15,1,23.2,16.8,0.738908371041,9.5,2.4,13290,40974.3,54264.3,26.3,26.3
+04_disks_with_memory,gpt-5-mini,4,10,4096,0.5,0,0,0.5,,11.9,0.793333333333,54,26.1,0.491815877294,3,0.1,13541.7,38851.5,52393.2,54.1,48.2
+04_disks_with_memory_avoid_repeat,gpt-5-mini,4,10,4096,0.7,0,0.5,0.7,,12.3,0.82,36.4,18.4,0.581090533811,4.8,0,9622,20112.1,29734.1,36.4,26.2857142857
+baseline_04_disks,gpt-5-mini,4,10,4096,0.5,0,0.1,0.5,,11.5,0.766666666667,50.7,23.4,0.483330623306,3.3,0.1,11132.2,35685.3,46817.5,50.8,41.6
+05_disks__distance_feedback,gpt-5-mini,5,10,4096,0.4,0,0,0.1,0.4,22,0.709677419355,212.8,84.4,0.407191587978,3.5,0.1,50028.5,132294.4,182322.9,212.9,160.25
+05_disks__distance_feedback_with_memory,gpt-5-mini,5,10,4096,0.9,0,0,0.4,0.9,30.2,0.974193548387,152.5,69.8,0.477151851215,4.1,0.1,40707.2,100032.8,140740,152.6,142
+05_disks__distance_feedback_with_memory_avoid_repeat,gpt-5-mini,5,10,4096,0.6,0,0.1,0.3,0.6,24,0.774193548387,171.4,69.7,0.463473513596,5.4,0.3,48352.2,93518.4,141870.6,171.7,120.833333333
+05_disks_distance_enforcement_random,random,5,10,,1,0,0,1,1,31,1,51.1,31,0.339859705411,6.1,0,,,,92.6,92.6
+05_disks_natural_language_algorithm,gpt-5-mini,5,10,4096,1,1,1,1,1,31,1,31,31,1,,0,13090,7800.9,20890.9,31,31
+05_disks_natural_language_algorithm_with_memory,gpt-5-mini,5,10,4096,1,1,1,1,1,31,1,31,31,1,,0,14030.2,7581.7,21611.9,31,31
+05_disks_natural_language_guidance,gpt-5-mini,5,10,4096,0,0,0,0,0,17.9,0.577419354839,246,89.4,0.360483870968,5.5,2,70456.6,87896.6,158353.2,248,
+05_disks_natural_language_guidance_with_memory,gpt-5-mini,5,10,4096,0.1,0,0,0,0.1,16,0.516129032258,239.4,87.5,0.367899291896,6.8,0.2,75668.6,83303.5,158972.1,239.6,164
+05_disks_natural_language_guidance_with_memory_distance_feedback,gpt-5-mini,5,10,4096,0.2,0,0,0,0.2,21,0.677419354839,232.9,89.5,0.388337537392,3.6,0.1,75904.2,80816.5,156720.7,233,173
+05_disks_no_increace_distance,gpt-5-mini,5,10,4096,1,0,0.2,1,1,31,1,42.4,31,0.454363582504,10.3,0.3,16482.5,44513.3,60995.8,69,69
+05_disks_no_increace_distance_with_memory,gpt-5-mini,5,10,4096,1,0,0.5,1,1,31,1,43.5,31,0.496997498738,13,0.2,17023.9,42586.5,59610.4,63.6,63.6
+05_disks_no_increace_distance_with_memory_avoid_repeat,gpt-5-mini,5,10,4096,1,0,1,1,1,31,1,43.2,31,0.661093941698,5.3,0,12983.7,25977.9,38961.6,47.4,47.4
+05_disks_no_repeat-disk_random,random,5,10,,0,0,0,0,0,9,0.290322580645,52,19.7,0.158870967742,6.1,0,,,,124,
+05_disks_no_undo_random,random,5,10,,0,0,0,0,0,7.1,0.229032258065,81.4,28.5,0.229838709677,2.4,0,,,,124,
+05_disks_random,random,5,10,,0,0,0,0,0,6.9,0.222580645161,124,40.7,0.328225806452,1.6,0,,,,124,
+05_disks_random_distance_enforcement_no_retry,random,5,10,,1,0,0.1,1,1,31,1,54.1,31,0.408345820916,4.7,0,,,,77.1,77.1
+05_disks_random_distance_enforcerment_no_undo,random,5,10,,1,0,0.7,1,1,31,1,40.5,31,0.516983761523,4.6,0,,,,61.1,61.1
+05_disks_recursive_code,gpt-5-mini,5,10,4096,0.6,0,0,0.2,0.6,27.8,0.896774193548,156.8,72.2,0.390436670887,13,34.7,94202.8,294192.3,388395.1,195.5,160.5
+05_disks_recursive_code_distance_enforcement,gpt-5-mini,5,10,4096,1,0,0.9,1,1,31,1,33.6,31,0.660109597472,25,4.1,23607.7,57720.8,81328.5,48.3,48.3
+05_disks_recursive_code_distance_enforcement_with_memory,gpt-5-mini,5,10,4096,1,0,1,1,1,31,1,32.3,31,0.776234703194,12.6666666667,3.9,20865.5,56726.4,77591.9,40.5,40.5
+05_disks_recursive_code_distance_feedback,gpt-5-mini,5,10,4096,0.4,0,0,0.2,0.4,26.7,0.861290322581,160.4,72.3,0.395063684076,9.4,29.8,94938.5,282760.4,377698.9,193.8,112.5
+05_disks_recursive_code_distance_feedback_with_memory,gpt-5-mini,5,10,4096,1,0,0.3,0.8,1,31,1,87.9,49.2,0.565577996153,12.9,7.9,51565.1,169822.2,221387.3,98.9,98.9
+05_disks_recursive_code_with_memory,gpt-5-mini,5,10,4096,0.7,0,0.2,0.5,0.7,28.7,0.925806451613,126.5,62.3,0.511724008161,18,14.9,75420.6,266818.8,342239.4,147,103.714285714
+05_disks_with_memory,gpt-5-mini,5,10,4096,0.1,0,0,0.1,0.1,16.1,0.51935483871,123.2,49.1,0.397107438017,5.3,0.5,31755.1,86108.9,117864,123.7,121
+05_disks_with_memory_avoid_repeat,gpt-5-mini,5,10,4096,0.8,0,0,0.4,0.8,27.2,0.877419354839,153.7,64,0.445061155696,5.6,0.4,41864.8,86616.8,128481.6,154.1,130.625
+baseline_05_disks,gpt-5-mini,5,10,4096,0.2,0,0,0.2,0.2,17.4,0.561290322581,119.7,50.5,0.428737214792,3.3,0.1,26963.8,82590,109553.8,119.8,103
+06_disks__distance_feedback,gpt-5-mini,6,10,4096,0.1,0,0,0,0.1,22.2,0.352380952381,493.8,186.5,0.377837494221,4.3,1,119242.4,297019.4,416261.8,494.8,412
+06_disks__distance_feedback_with_memory,gpt-5-mini,6,10,4096,0,0,0,0,0,35.5,0.563492063492,503.4,194,0.384920634921,3.7,0.6,137557.8,329737.1,467294.9,504,
+06_disks__distance_feedback_with_memory_avoid_repeat,gpt-5-mini,6,10,4096,0.3,0,0,0,0.3,38.9,0.61746031746,462.7,167,0.364061712846,8.1,0.6,133373.6,251760.3,385133.9,463.3,368.333333333
+06_disks_distance_enforcement_random,random,6,10,,1,0,0,1,1,63,1,108,63,0.322689977659,4.8,0,,,,196.8,196.8
+06_disks_natural_language_algorithm,gpt-5-mini,6,10,4096,1,1,1,1,1,63,1,63,63,1,,0,26971.2,13904.7,40875.9,63,63
+06_disks_natural_language_algorithm_with_memory,gpt-5-mini,6,10,4096,1,1,1,1,1,63,1,63,63,1,,0,28951.4,14437.8,43389.2,63,63
+06_disks_natural_language_guidance,gpt-5-mini,6,10,4096,0,0,0,0,0,18.8,0.298412698413,503.8,172.5,0.342261904762,3,0.2,146170,138656.6,284826.6,504,
+06_disks_natural_language_guidance_with_memory,gpt-5-mini,6,10,4096,0,0,0,0,0,27.9,0.442857142857,503.6,179.7,0.356547619048,5.8,0.4,162254.6,153369.6,315624.2,504,
+06_disks_natural_language_guidance_with_memory_distance_feedback,gpt-5-mini,6,10,4096,0,0,0,0,0,28.7,0.455555555556,503.9,184.3,0.365674603175,4.2,0.1,167271,154269.5,321540.5,504,
+06_disks_no_increace_distance,gpt-5-mini,6,10,4096,1,0,0.1,1,1,63,1,93.8,63,0.404172870061,11.2,0.2,38775.7,104558.5,143334.2,157.8,157.8
+06_disks_no_increace_distance_with_memory,gpt-5-mini,6,10,4096,1,0,0.3,1,1,63,1,82.9,63,0.489604187005,13,0.2,36101.3,91128.2,127229.5,130.9,130.9
+06_disks_no_increace_distance_with_memory_avoid_repeat,gpt-5-mini,6,10,4096,1,0,1,1,1,63,1,93.3,63,0.601051419431,8.1,0.4,29641.3,61579.6,91220.9,105.3,105.3
+06_disks_no_repeat-disk_random,random,6,10,,0,0,0,0,0,13,0.206349206349,88.5,32.9,0.130555555556,4.8,0,,,,252,
+06_disks_no_undo_random,random,6,10,,0,0,0,0,0,17.3,0.274603174603,165,60.5,0.240079365079,2,0,,,,252,
+06_disks_random,random,6,10,,0,0,0,0,0,11.4,0.180952380952,252,87.7,0.348015873016,1.6,0,,,,252,
+06_disks_random_distance_enforcement_no_retry,random,6,10,,1,0,0,1,1,63,1,100.3,63,0.43019265683,3.1,0,,,,147.6,147.6
+06_disks_random_distance_enforcerment_no_undo,random,6,10,,1,0,0.7,1,1,63,1,84.8,63,0.53195275614,5.4,0,,,,119.1,119.1
+06_disks_recursive_code,gpt-5-mini,6,10,4096,0.2,0,0,0,0.2,44.5,0.706349206349,414.6,160,0.349162477859,6.9,48.7,227352.1,665768.1,893120.2,466.8,318
+06_disks_recursive_code_distance_enforcement,gpt-5-mini,6,10,4096,1,0,0.6,1,1,63,1,76,63,0.497980667218,20.2,5.5,65281.3,154578.8,219860.1,130.6,130.6
+06_disks_recursive_code_distance_enforcement_with_memory,gpt-5-mini,6,10,4096,1,0,1,1,1,63,1,75.2,63,0.683322180499,17,7,49242.3,128031.6,177273.9,94.2,94.2
+06_disks_recursive_code_distance_feedback,gpt-5-mini,6,10,4096,0.1,0,0,0,0.1,37,0.587301587302,427,160.6,0.33592729734,6.5,52.6,239759.7,674271.8,914031.5,483.5,299
+06_disks_recursive_code_distance_feedback_with_memory,gpt-5-mini,6,10,4096,0.2,0,0,0.1,0.2,43.2,0.685714285714,422.3,161.9,0.360749858266,12.3,34.6,243133.9,720295.7,963429.6,460.7,287.5
+06_disks_recursive_code_with_memory,gpt-5-mini,6,10,4096,0.3,0,0,0,0.3,52.5,0.833333333333,433.7,173.7,0.370984919037,14.3,35.4,244440,719403.1,963843.1,471.3,395
+06_disks_with_memory,gpt-5-mini,6,10,4096,0,0,0,0,0,18.3,0.290476190476,251.4,95,0.376984126984,6.7,0.6,66243.4,179582.5,245825.9,252,
+06_disks_with_memory_avoid_repeat,gpt-5-mini,6,10,4096,0.1,0,0,0,0.1,23.3,0.369841269841,494.4,170.5,0.345136284426,6.4,1.1,137697.2,275790.2,413487.4,495.5,419
+baseline_06_disks,gpt-5-mini,6,10,4096,0,0,0,0,0,9.7,0.153968253968,250.6,90.5,0.359126984127,3.5,1.4,58232.4,168721.6,226954,252,
+07_disks_distance_enforcement_random,random,7,10,,1,0,0,1,1,127,1,211.3,127,0.320645584439,6.1,0,,,,399.7,399.7
+07_disks_natural_language_algorithm,gpt-5-mini,7,10,4096,1,1,1,1,1,127,1,127,127,1,,0,55129.6,33517.6,88647.2,127,127
+07_disks_natural_language_algorithm_with_memory,gpt-5-mini,7,10,4096,1,1,1,1,1,127,1,127,127,1,,0,59163.8,33459.2,92623,127,127
+07_disks_no_increace_distance,gpt-5-mini,7,10,4096,1,0,0,1,1,127,1,193.2,127,0.372353347292,8.9,0.6,86785.7,212598,299383.7,343.4,343.4
+07_disks_no_increace_distance_with_memory,gpt-5-mini,7,10,4096,1,0,0.1,1,1,127,1,175.4,127,0.468365231248,17.9,0.7,76922.9,183498.2,260421.1,273.1,273.1
+07_disks_no_increace_distance_with_memory_avoid_repeat,gpt-5-mini,7,10,4096,1,0,1,1,1,127,1,192,127,0.587988714444,5,0.2,62536.3,130765.7,193302,217.2,217.2
+07_disks_random_distance_enforcement_no_retry,random,7,10,,1,0,0,1,1,127,1,199.8,127,0.432844886107,5,0,,,,294,294
+07_disks_random_distance_enforcerment_no_undo,random,7,10,,1,0,0.4,1,1,127,1,171.2,127,0.500524199104,4.1,0,,,,254.6,254.6
+07_disks_with_memory,gpt-5-mini,7,10,4096,0,0,0,0,0,19.5,0.153543307087,506.6,171.9,0.338385826772,5.3,1.4,136624.2,363018,499642.2,508,
+baseline_07_disks,gpt-5-mini,7,10,4096,0,0,0,0,0,18.3,0.144094488189,506.3,168.5,0.331692913386,4.1,1.7,120418,327350.7,447768.7,508,
+08_disks_distance_enforcement_random,random,8,10,,1,0,0,1,1,255,1,417.1,255,0.324491876378,4.8,0,,,,789.3,789.3
+08_disks_natural_language_algorithm,gpt-5-mini,8,10,4096,1,1,1,1,1,255,1,255,255,1,,0,112208.4,57737.3,169945.7,255,255
+08_disks_natural_language_algorithm_with_memory,gpt-5-mini,8,10,4096,1,1,1,1,1,255,1,255,255,1,,0,120369,60383.9,180752.9,255,255
+08_disks_no_increace_distance_with_memory,gpt-5-mini,8,10,4096,1,0,0,1,1,255,1,374.2,255,0.433224117175,8.4,1.2,171253.5,390051.6,561305.1,594.2,594.2
+08_disks_no_increace_distance_with_memory_avoid_repeat,gpt-5-mini,8,10,4096,1,0,1,1,1,255,1,383.1,255,0.582339192765,7.2,0.7,129196.6,255702.6,384899.2,438.8,438.8
+09_disks_natural_language_algorithm,gpt-5-mini,9,10,4096,1,0.9,1,1,1,511,1,511.2,511,0.999610136452,7,0,228004.4,134705.9,362710.3,511.2,511.2
+09_disks_natural_language_algorithm_with_memory,gpt-5-mini,9,10,4096,1,0.9,1,1,1,511,1,511.2,511,0.999610136452,381,0,244321.8,137862.1,382183.9,511.2,511.2
+10_disks_natural_language_algorithm,gpt-5-mini,10,10,4096,1,1,1,1,1,1023,1,1023,1023,1,,0,462431.2,233555,695986.2,1023,1023
+10_disks_natural_language_algorithm_with_memory,gpt-5-mini,10,10,4096,1,1,1,1,1,1023,1,1023,1023,1,,0,495129,243428.8,738557.8,1023,1023
+
+Field descriptions,,,,,,,,,,,,,,,,,,,,,
+experiment_name,Current research batch ID; uses the standardized experiment names.,,,,,,,,,,,,,,,,,,,,
+model,"Recorded model, or random for the uniform legal-move agent.",,,,,,,,,,,,,,,,,,,,
+num_disks,"Actual number of disks from run metadata, not inferred from the filename.",,,,,,,,,,,,,,,,,,,,
+num_runs,Total observed runs included in this row. All success rates use this denominator.,,,,,,,,,,,,,,,,,,,,
+max_output_tokens,"Per-response output budget, including reasoning tokens; blank for random agents.",,,,,,,,,,,,,,,,,,,,
+success_rate,Observed successful runs divided by all included runs.,,,,,,,,,,,,,,,,,,,,
+success_rate_at_1x,Observed successes within 1 * (2^num_disks - 1) attempts divided by all included runs. Exact-boundary success counts. Stopped failures are not extrapolated.,,,,,,,,,,,,,,,,,,,,
+success_rate_at_2x,Observed successes within 2 * (2^num_disks - 1) attempts divided by all included runs. Exact-boundary success counts. Stopped failures are not extrapolated.,,,,,,,,,,,,,,,,,,,,
+success_rate_at_4x,Observed successes within 4 * (2^num_disks - 1) attempts divided by all included runs. Exact-boundary success counts. Stopped failures are not extrapolated.,,,,,,,,,,,,,,,,,,,,
+success_rate_at_8x,Observed successes within 8 * (2^num_disks - 1) attempts divided by all included runs. Exact-boundary success counts. Stopped failures are not extrapolated. Blank below five disks.,,,,,,,,,,,,,,,,,,,,
+avg_furthest_ff_reference_state_reached,"Average highest reference board index visited, recomputed from states; initial board is index zero.",,,,,,,,,,,,,,,,,,,,
+avg_normalized_ff_reference_state_progress,Average highest reference index divided by optimal move count.,,,,,,,,,,,,,,,,,,,,
+avg_executed_actions,Average accepted moves. Rejected and empty attempts do not change the board.,,,,,,,,,,,,,,,,,,,,
+avg_distance_reducing_steps,"Average number of accepted moves that strictly reduce exact goal distance per saved run. Equal-distance, regressive, rejected, malformed, and empty attempts do not count. Repeatedly regained progress counts each time.",,,,,,,,,,,,,,,,,,,,
+avg_normalized_distance_reducing_steps,"Mean of each run's distance-reducing accepted moves divided by that run's total attempted turns, on a 0-1 scale. Rejected, malformed, and empty attempts remain in the denominator. Zero-turn runs are omitted rather than assigned a fabricated ratio.",,,,,,,,,,,,,,,,,,,,
+avg_first_non_distance_reducing_move_turn,"Average one-based attempted-turn number of the first accepted move that leaves exact goal distance equal or increases it, among runs with such a move only. Rejected, malformed, and empty attempts do not trigger this event. Blank when no included run has such an accepted move; not the executed-move index.",,,,,,,,,,,,,,,,,,,,
+avg_invalid_domain_actions,Average game-rule rejections; history and distance-enforcement rejections are excluded.,,,,,,,,,,,,,,,,,,,,
+avg_input_tokens,Average reported input tokens per run; blank for random agents.,,,,,,,,,,,,,,,,,,,,
+avg_output_tokens,"Average reported output tokens per run, including reasoning; source zero-usage anomalies are preserved.",,,,,,,,,,,,,,,,,,,,
+avg_total_tokens,Average reported input plus output tokens over the complete observed run.,,,,,,,,,,,,,,,,,,,,
+avg_total_turns,"Average attempted answers, including rejections, malformed answers, and empty answers.",,,,,,,,,,,,,,,,,,,,
+avg_total_turns_successful_runs,Average attempts among successful runs only; blank when none succeeds.,,,,,,,,,,,,,,,,,,,,
+
+Run name descriptions,,,,,,,,,,,,,,,,,,,,,
+baseline_NN_disks,"Rules, board, and goal without extra guidance or enforcement.",,,,,,,,,,,,,,,,,,,,
+NN_disks,Actual disk count is also checked against metadata.,,,,,,,,,,,,,,,,,,,,
+_with_memory,Last three accepted moves supplied in feedback.,,,,,,,,,,,,,,,,,,,,
+_avoid_repeat,"Advisory avoid-repeat-disk tip, not hard enforcement.",,,,,,,,,,,,,,,,,,,,
+_no_increace_distance / _distance_enforcement,Reject distance increases while allowing equal distance.,,,,,,,,,,,,,,,,,,,,
+_distance_feedback,Execute all legal moves and label closer/farther/equal.,,,,,,,,,,,,,,,,,,,,
+_no_undo_random,Hard immediate-undo rejection for random proposals.,,,,,,,,,,,,,,,,,,,,
+_no_repeat-disk_random,Hard repeated-disk rejection for random proposals.,,,,,,,,,,,,,,,,,,,,
+_random,Uniform sampling over game-legal moves; no model tokens.,,,,,,,,,,,,,,,,,,,,
+_natural_language_algorithm,Explicit procedure plus a distance-derived counter.,,,,,,,,,,,,,,,,,,,,
+_natural_language_guidance,Short alternation/cycle hint without the counter.,,,,,,,,,,,,,,,,,,,,
+_recursive_code,Explicit Python recursive algorithm supplied to the agent as prompt text.,,,,,,,,,,,,,,,,,,,,
+_random_distance_enforcement_no_retry,Random agent with distance enforcement and per-board memory of distance-increase rejections. The first rejected attempt consumes a turn; that move is excluded on the same board for the rest of the run.,,,,,,,,,,,,,,,,,,,,
+_random_distance_enforcerment_no_undo,"Random agent with distance enforcement and undo moves excluded before selection, so undo attempts consume no turns. Distance-increase rejections still consume turns. The spelling 'enforcerment' is retained from the saved run IDs.",,,,,,,,,,,,,,,,,,,,
+
+Scope note,"123 complete batches and 0 partial batches; 1,230 runs across 26 configurations. Includes saved random-agent selection-filter conditions and the final six-disk recursive-code reruns. Historical runs, tests, standalone trials, disk-1-cycle-tip experiments, and FF assistance are excluded. Memory-only batches are retained. Metrics are recomputed from the audited trajectories. Success rates always use all saved runs as the denominator; unobserved continuations are not extrapolated. 8x rates are blank below five disks. Source analysis: results/analysis/current_experiments_20261202.",,,,,,,,,,,,,,,,,,,,
